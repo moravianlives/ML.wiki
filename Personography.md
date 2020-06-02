@@ -1,4 +1,5 @@
-# Decisions (by date, in reverse chronological order)
+# Decisions
+_(by date, in reverse chronological order)_
 
 * **2020-06-02**: Unique Identifiers for people. There may be one person with multiple documents associated with them. So a person with one mlper# can have multiple references. example:
 > * Ashley, Hannah (Ful/SS/19) and Ashly, Hannah (Ful/3/55) are the same person, with one ID: #mlper000218.
